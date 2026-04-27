@@ -1,0 +1,29 @@
+.env
+
+# Build output
+dist
+*.tsbuildinfo
+
+# Dependencies
+node_modules
+
+# Editor / tooling
+.vscode
+.venv
+.turbo
+.next
+
+# Data stores
+vector_store
+chroma_db
+
+# Stale compiled output in packages/core (outside dist/)
+packages/core/*.js
+packages/core/*.d.ts
+packages/core/cli/
+packages/core/config/
+packages/core/embedding/
+packages/core/loader/
+packages/core/preprocessors/
+packages/core/types/
+packages/core/version/

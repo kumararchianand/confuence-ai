@@ -1,0 +1,30 @@
+{
+  "name": "@confluence-ai/core",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "prebuild": "rm -rf dist",
+    "build": "tsc",
+    "preindex": "pnpm build",
+    "index": "node dist/cli/index-docs.js"
+  },
+  "dependencies": {
+    "@langchain/community": "^0.0.32",
+    "@langchain/core": "^1.0.3",
+    "@langchain/ollama": "^1.0.0",
+    "@langchain/textsplitters": "^1.0.0",
+    "@types/cli-progress": "^3.11.5",
+    "@types/inquirer": "^9.0.7",
+    "axios": "^1.6.2",
+    "chromadb": "^1.8.1",
+    "cli-progress": "^3.12.0",
+    "dotenv": "^16.3.1",
+    "inquirer": "^9.2.14",
+    "tsx": "^4.20.6",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
